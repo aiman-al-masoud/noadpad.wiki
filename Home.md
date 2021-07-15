@@ -18,7 +18,7 @@ With Noadpad you get a solid little app, that gets the job DONE. It includes mos
 
 You can fork this repo any-time (read the license for details).
 
-If you have any suggestions you'd like to make, or if you'd like to see a new feature coming to the app, please feel free to contact me. No guarantee that the feature will be added, but you'll be heard.
+If you have any suggestions you'd like to make, or if you'd like to see a new feature coming to the app, please feel free to contact me. No guarantee that the feature will be added, but your voice will be heard.
 
 
 
