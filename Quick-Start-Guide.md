@@ -9,6 +9,9 @@ Pages are sorted by order of the date (and time) they were last modified.
 In case of many pages, scrolling down on the list will load more of the older ones.
 
 
+<img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/pages_list.jpeg" alt="pages list" width="200"/>
+
+<img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/pages_light.jpeg" alt="pages list" width="200"/>
 
 
 ### Search: 
@@ -43,6 +46,8 @@ long press on the page until its color changes.
 
 # RECYCLE BIN:
 
+<img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/recycle_bin.jpeg" alt="pages list" width="200"/>
+
 Allows you to select multiple pages, to either delete them or restore them.
 
 Additionaly, you can delete all of them in one go (empty recycle bin).
@@ -51,6 +56,13 @@ You can also inspect any given page in the Editor, but you must restore it first
 
 
 # EDITOR/READER ACTIVITY:
+
+<img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/editor.jpeg" alt="editor" width="200"/>
+
+<img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/editor_menu.jpeg" alt="editor" width="200"/>
+
+
+
 
 ### Search:
 Allows you to search for tokens within a single page. Volume up/down to scroll.
@@ -72,6 +84,13 @@ directly edit the source html.
 
 ### Style:
 After placing your cursor anywhere on a paragraph of text, you can select one of the available styles, and the text in the whole paragraph will get styled accordingly.
+
+<img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/editor_styles.jpeg" alt="editor" width="200"/>
+
+<img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/editor_style_applied.jpeg" alt="editor" width="200"/>
+
+
+
 
 ### Import image:
 imports an image from the local filesystem to the current page. (You can import any number of images to a page).
