@@ -10,6 +10,7 @@ Noadpad is a free and opensource, lightweight notepad app for your android devic
 * Light mode and dark mode.
 * Adjust your editor's text-size.
 * Compact more note-files into a single one.
+* Search for keywords in all files.
 * Search for tokens within a single file.
 * & more!
  
