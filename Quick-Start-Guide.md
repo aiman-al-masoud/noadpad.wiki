@@ -106,6 +106,14 @@ The editor will also remember, for each page, the last position your cursor was 
 
 # SETTINGS:
 
+
+<img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/settings_dark.jpeg" alt="settings" width="200"/>
+
+
+<img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/settings_changing_to_light.jpeg" alt="settings" width="200"/>
+
+<img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/settings_light.jpeg" alt="settings" width="200"/>
+
 Contains a few app-wide options and actions.
 
 ### Auto launch the app to a blank page:
