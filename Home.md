@@ -1,6 +1,6 @@
 # Welcome to Noadpad!
 
-Noadpad is a lightweight, no-frills notepad app for your android device! Aside from offering the basics, it includes some text-styling and image-insertion features, that will enrich your note-taking experience! 
+Noadpad is a free and opensource, lightweight notepad app for your android device! Aside from offering the basics, it includes some text-styling and image-insertion features, that will enrich your note-taking experience! 
 
 ## Some of the main features include:
 
