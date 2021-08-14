@@ -98,6 +98,10 @@ imports an image from the local filesystem to the current page. (You can import 
 ### Add doodle:
 Lets the user draw something, and adds the drawing as an image to the current page. (You can add any number of doodles to a page).
 
+
+
+<img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/images.jpeg" alt="editor" width="200"/>
+
 ### Saving your progress:
 The editor will automatically save a non empty page when you exit.
 The editor will also remember, for each page, the last position your cursor was on, and relaunch the page to that position.
