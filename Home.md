@@ -17,7 +17,7 @@ Noadpad is a fast and lightweight notepad app for your android device! Aside fro
 
 
 ### If you're willing to give it a try, download the<a href="https://github.com/aiman-al-masoud/noadpad/releases"> latest stable release</a>! And consider checking out the 
-<a href="https://github.com/aiman-al-masoud/noadpad/wiki/Quick-Start-Guide">quick-start guide</a>!
+### <a href="https://github.com/aiman-al-masoud/noadpad/wiki/Quick-Start-Guide">quick-start guide</a>!
 
 [Quick Start Guide](https://github.com/aiman-al-masoud/noadpad/wiki/Quick-Start-Guide) (Englsih)
 
