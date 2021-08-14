@@ -1,1 +1,0 @@
-https://github.com/aiman-al-masoud/noadpad/releases
