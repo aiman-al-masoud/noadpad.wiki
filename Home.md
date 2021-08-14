@@ -1,11 +1,20 @@
 # Welcome to Noadpad!
 
-Noadpad is a fast and lightweight notepad app for your android device! Asides from offering the basics, it includes some text-styling and image-insertion features that will enrich your note-taking experience! 
+Noadpad is a fast and lightweight notepad app for your android device! Aside from offering the basics, it includes some text-styling and image-insertion features, that will enrich your note-taking experience! 
 
-## Some of the main features are:
+## Some of the main features include:
 
+* Backup and restore your notes as a single zip file.
+* Add images and "doodles" to your notes.
+* Add styling to your note's paragraphs.
+* Light mode and dark mode.
+* Adjust your editor's text-size.
+* Compact more note-files into a single one.
+* Search for tokens within a single file.
+* & more!
+ 
 
-## If you want to know more, please hop over to the quick-start guide!
+## If you're willing to give it a try, download the latest stable release! And consider giving a look to the quick-start guide!
 
 
 
