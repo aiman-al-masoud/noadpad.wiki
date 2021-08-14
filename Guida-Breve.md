@@ -1,5 +1,8 @@
-### Vocab:
+### Glossario:
 * Pagina: una pagina è un singolo file di appunti.
+
+### Sulla lingua:
+L'app è disponibile in italiano, se è impostato a lingua di sistema.
 
 # LA LISTA DI PAGINE:
 
