@@ -103,7 +103,7 @@ Permette all'utente di disegnare qualcosa, aggiungendo il disegno come immagine 
 
 ### Salvare il progresso:
 L'editor salverà automaticamente il contenuto di una pagina non-vuota al momento dell'uscita.
-L'editor si ricorderà inoltre, per ogni pagina, l'ultima posizione che il cursore occupava, e rilancerà l'app a quella posizione.
+L'editor si ricorderà inoltre, per ogni pagina, l'ultima posizione che il cursore occupava, e rilancerà la pagina a quella posizione.
 
 
 # IMPOSTAZIONI:
