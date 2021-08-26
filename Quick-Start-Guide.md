@@ -98,9 +98,39 @@ imports an image from the local filesystem to the current page. (You can import 
 ### Add doodle:
 Lets the user draw something, and adds the drawing as an image to the current page. (You can add any number of doodles to a page).
 
-
+<img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/doodle.jpeg" alt="doodle" width="200"/>
 
 <img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/images.jpeg" alt="editor" width="200"/>
+
+### Take Photo
+
+You can also take a photo and have it added to the page you're editing, directly from the app.
+
+### Record Audio
+
+Lets you record an audio clip through the device's microphone. The clip can be played back later by tapping on a text link. (Important: do not edit the audio's text link, or else you'll lose the ability to play it back).
+
+
+<img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/audio_playing.jpeg" alt="editor" width="200"/>
+
+### Import Audio Clip
+
+You can also import an audio clip from another location on the device.
+
+
+### Add Link
+
+Allows you to add a clickable hyperlink to a website. 
+
+<img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/adding_link.jpeg" alt="editor" width="200"/>
+
+<img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/added_link.jpeg" alt="editor" width="200"/>
+
+
+
+
+
+
 
 ### Saving your progress:
 The editor will automatically save a non empty page when you exit.
