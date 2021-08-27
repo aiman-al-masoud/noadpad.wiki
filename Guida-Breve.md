@@ -99,7 +99,39 @@ importa un'immagine dal filesystem alla pagina visualizzata. (Si può importare 
 Permette all'utente di disegnare qualcosa, aggiungendo il disegno come immagine alla pagina visualizzata. (Si può aggiungere un numero qualsiasi di disegni ad una pagina).
 
 
+<img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/doodle.jpeg" alt="scarabocchio" width="200"/>
+
 <img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/images.jpeg" alt="editor" width="200"/>
+
+
+
+
+
+### Scatta Foto
+
+Si può pure scattare una foto e verderla aggiunta alla pagina che si sta modificando, tutto direttamente dall'app.
+
+### Registra Audio
+
+Permette di registrare uno spezzone audio attraverso il microfono del dispositivo. Lo spezzone può poi essere riprodotto pigiando su un link testuale. (<b>Importante</b>: non modificare il link dell'audio, o si perde l'abilità di riprodurlo).
+
+
+<img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/audio_playing.jpeg" alt="editor" width="200"/>
+
+### Importa Spezzone Audio
+
+Si può anche importare uno spezzone audio da un'altra posizione sul dispositivo.
+
+
+### Aggiungi Link
+
+Permette di aggiungere un link ipertestuale cliccabile per un sito web.
+
+<img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/adding_link.jpeg" alt="editor" width="200"/>
+
+<img src="https://github.com/aiman-al-masoud/noadpad/blob/master/screenshots/added_link.jpeg" alt="editor" width="200"/>
+
+
 
 ### Salvare il progresso:
 L'editor salverà automaticamente il contenuto di una pagina non-vuota al momento dell'uscita.
