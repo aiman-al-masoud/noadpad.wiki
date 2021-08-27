@@ -158,10 +158,13 @@ qui puoi scegliere fra alcuni temi globali predefiniti (colori del testo e dello
 ### Esporta pagine:
 questo creerà un file zip contenente tutti i dati delle tue pagine. Potrai esportare questo file zip attraverso qualsiasi canale disponibile sul tuo dispositivo. Questo a scopo di backup, o anche di condivisione degli appunti.
 
+Si possono anche esportare quante pagine si vogliono selezionandole dalla lista di pagine.
+
 ### Importa pagine: 
 permette di selezionare un file zip contenente dati da pagine esportate in precedenza. Le pagine saranno importate nella tua lista di pagine attuale. Nel caso di due pagine create nello stesso esatto mullisecondo, le nuove potrebbero sovrascrivere le vecchie.
 Se non trovi subito le pagine che hai importato, riavvia l'app.
 
+Si può anche importare un lotto di pagine cliccando su un file zip compatibile fuori dall'applicazione.
 
 
 
