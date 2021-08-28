@@ -18,7 +18,7 @@ Noadpad is a free and open-source, lightweight notepad app for your Android devi
 
 
 
-### I'd be glad if you'd give it a try! Head over to the <a href="https://play.google.com/store/apps/details?id=com.luxlunaris.noadpadlight">Play Store</a>, or download the<a href="https://github.com/aiman-al-masoud/noadpad/releases"> latest stable release</a>. (And consider checking out the <a href="https://github.com/aiman-al-masoud/noadpad/wiki/Quick-Start-Guide">quick-start guide</a>  ).
+### I'd be glad if you'd give it a try! Head over to the <a href="https://play.google.com/store/apps/details?id=com.luxlunaris.noadpadlight">Play Store</a>, or download the<a href="https://github.com/aiman-al-masoud/noadpad/releases"> latest stable release</a>. (And consider checking out the <a href="https://github.com/aiman-al-masoud/noadpad/wiki/Quick-Start-Guide">quick-start guide</a> ).
 
 [Quick Start Guide](https://github.com/aiman-al-masoud/noadpad/wiki/Quick-Start-Guide) (English)
 
