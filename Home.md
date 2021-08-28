@@ -1,6 +1,6 @@
 # Welcome to Noadpad!
 
-Noadpad is a free and open-source, lightweight notepad app for your Android device! Aside from basic text editing, the app offers image-insertion, including the ability to sketch quick drawings ("doodles") directly from the app, recording audio-notes, web-link insertion as well as some basic text styles.
+Noadpad is a free and open-source, lightweight notepad app for your Android device! Aside from basic text editing, the app offers image-insertion, including the ability to sketch quick drawings ("doodles") directly from the app, recording audio-notes, web-link insertion, as well as some basic text styles.
 
 ## Some of the main features include:
 
