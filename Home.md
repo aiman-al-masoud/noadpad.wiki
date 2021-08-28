@@ -1,18 +1,18 @@
 # Welcome to Noadpad!
 
-Noadpad is a free and opensource, lightweight notepad app for your android device! Aside from offering the basics, it includes some text-styling and image-insertion features, that will enrich your note-taking experience! 
+Noadpad is a free and open-source, lightweight notepad app for your Android device! Aside from basic text editing, the app offers image-insertion, including the ability to sketch quick drawings ("doodles") directly from the app, recording audio-notes, web-link insertion as well as some basic text styles.
 
 ## Some of the main features include:
 
 * Backup and restore your notes as a single zip file.
-* Add images and "doodles" to your notes.
+* Search for keywords in all files.
+* Search for tokens within a single file.
+* Add images and drawings to your notes.
 * Record and/or import audio-notes.
 * Add styling to your note's paragraphs.
 * Light mode and dark mode.
 * Adjust your editor's text-size.
-* Compact more note-files into a single one.
-* Search for keywords in all files.
-* Search for tokens within a single file.
+* <i>Compact</i> more note-files into a single one.
 * & more!
  
 
