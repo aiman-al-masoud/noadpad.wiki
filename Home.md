@@ -6,6 +6,7 @@ Noadpad is a free and opensource, lightweight notepad app for your android devic
 
 * Backup and restore your notes as a single zip file.
 * Add images and "doodles" to your notes.
+* Record and/or import audio-notes.
 * Add styling to your note's paragraphs.
 * Light mode and dark mode.
 * Adjust your editor's text-size.
